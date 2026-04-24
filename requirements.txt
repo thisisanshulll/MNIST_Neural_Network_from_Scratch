@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+opencv-python
+streamlit
+streamlit-drawable-canvas
+pandas
